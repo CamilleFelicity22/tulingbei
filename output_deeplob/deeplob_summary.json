@@ -1,0 +1,39 @@
+{
+  "config": {
+    "data_dir": "data",
+    "output_dir": "output_deeplob",
+    "seq_len": 100,
+    "horizon": 20,
+    "alpha": 0.0002,
+    "n_levels": 5,
+    "sample_stride": 1,
+    "batch_size": 256,
+    "epochs": 25,
+    "patience": 6,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "device": "cpu"
+  },
+  "dataset": {
+    "samples": 137505,
+    "train_samples": 82503,
+    "val_samples": 27501,
+    "test_samples": 27501,
+    "feature_count_per_timestep": 20,
+    "seq_len": 100
+  },
+  "metrics": {
+    "train_acc": 0.5719307176708726,
+    "train_f1_macro": 0.5694806655459482,
+    "val_acc": 0.43122068288425874,
+    "val_f1_macro": 0.357237823704528,
+    "test_acc": 0.420093814770372,
+    "test_f1_macro": 0.3615477314602025
+  },
+  "strategy": {
+    "total_mid_mid_pnl": 855.5,
+    "daily_mean_pnl": 855.5,
+    "daily_std_pnl": 0.0
+  }
+}

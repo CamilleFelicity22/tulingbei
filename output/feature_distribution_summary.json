@@ -1,0 +1,9 @@
+{
+  "n_features": 178,
+  "n_flagged_features": 35,
+  "max_nan_ratio": 0.0001449222854243981,
+  "max_tail_ratio_sigma": 0.0072823448425781675,
+  "max_const_ratio": 0.6995978406579472,
+  "median_in_minus1_1_ratio": 1.0,
+  "mean_in_minus1_1_ratio": 0.9098892355266679
+}
